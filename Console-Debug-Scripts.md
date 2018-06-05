@@ -98,6 +98,7 @@ Get CPS ?
 
 ```
 diag_codePerformance [{
+    testArray = [];
     testArray = testArray + [1];
     testArray set [_a, 1];
     testArray pushBack 1;
