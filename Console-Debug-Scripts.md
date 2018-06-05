@@ -85,7 +85,7 @@ Monitor Headlessclient FPS and quantity of AI assigned (change the counter and t
       [format["Worker:%1, FPS:%2, units:%3, counter:%4", clientOwner, diag_fps, {local _x}count allUnits, _this select 1]] remoteExec ["systemchat", 0];     
      }   
     ] remoteExec ["call", _x];     
-   }forEach workerArray; 
+   }forEach hcArray; 
    sleep 60; 
    _counter = _counter - 1; 
   };  
