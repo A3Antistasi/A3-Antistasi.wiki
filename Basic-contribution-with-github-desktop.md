@@ -4,7 +4,7 @@ You never directly commit to master, always create a branch and a Pull Request.
 ### Branch naming
 Your branch shoud start with either `add/update/feat/fix/hotfix/clean` followed by a couple of meaningfull words about your feature
 
-### Basic github desktop workflow
+### Basic git
 1. Moove to master branch (git checkout master)
 2. Fetch it and pull it (git pull --rebase)
 3. Create a branch from this freshly update master branch (git checkout -b my-feature)
