@@ -8,7 +8,7 @@ Your branch shoud start with either `add/update/feat/fix/hotfix/clean` followed 
 1. Moove to master branch (git checkout master)
 2. Fetch it and pull it (git pull --rebase)
 3. Create a branch from this freshly update master branch (git checkout -b my-feature)
-4. Commit and push you work often on this branch.
+4. Commit and push you work often.
 4. When you finished your features or pack of fixes, create a Pull Request and request a review from `A3-Antistasi/contributors`.
 5. Add a more or less long description so we can know what this PR is more precisly doing (especially for bug fixes you can just #numberofissue to link it)
 5. Keep working on this branch until the branch (PullRequest) is merged to master. 
