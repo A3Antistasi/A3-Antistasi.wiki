@@ -50,7 +50,7 @@ ACE full heal self(local)
 ```
 [player, player] call ace_medical_fnc_treatmentAdvanced_fullHeal;
 ```
-become commander
+Become commander
 ```
 player setVariable ["elegible",true,true]; 
 [player] call stavrosInit;
