@@ -50,6 +50,11 @@ ACE full heal self(local)
 ```
 [player, player] call ace_medical_fnc_treatmentAdvanced_fullHeal;
 ```
+become commander
+```
+player setVariable ["elegible",true,true]; 
+[player] call stavrosInit;
+```
 Disable damage, disable agression(local)
 ```
 player allowDamage false; player setCaptive true;
