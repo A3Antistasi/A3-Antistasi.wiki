@@ -99,13 +99,8 @@ Monitor Headlessclient FPS and quantity of AI assigned (change the counter and t
 remoteExec ["call", 2];
 ```
 
-Get CPS ?
-
+Teleport ammobox and other hq assets to you
+bandera (flag), cajaveh (vehicle ammobox), fuego (campfire/lamp) and mapa (the map)
 ```
-diag_codePerformance [{
-    testArray = [];
-    testArray = testArray + [1];
-    testArray set [_a, 1];
-    testArray pushBack 1;
-}, 0, 10000];
+caja setPos (getPos player);
 ```
