@@ -101,7 +101,7 @@ remoteExec ["call", 2];
 
 Teleport ammobox and other hq assets to you
 
-bandera (flag), cajaveh (vehicle ammobox), fuego (campfire/lamp) and mapa (the map)
+stavros (Petros), caja (ammobox), bandera (flag), cajaveh (vehicle ammobox), fuego (campfire/lamp) and mapa (the map)
 ```
 caja setPos (getPos player);
 ```
