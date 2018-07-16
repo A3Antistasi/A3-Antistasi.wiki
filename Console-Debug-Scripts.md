@@ -53,7 +53,7 @@ ACE full heal self(local)
 Become commander
 ```
 player setVariable ["elegible",true,true]; 
-[player] call stavrosInit;
+[player] call theBossInit;
 ```
 Disable damage, disable agression(local)
 ```
