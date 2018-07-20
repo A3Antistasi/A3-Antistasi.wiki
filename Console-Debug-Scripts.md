@@ -1,7 +1,7 @@
 Add self to membersPool, assign as the commander (local)
 ```
-membersPool pushBackUnique (getPlayerUID player); publicVariable "membersPool";
-Slowhand = player; publicVariable "Slowhand";
+miembros pushBackUnique (getPlayerUID player); publicVariable "miembros";
+theBoss = player; publicVariable "theBoss";
 ```
 
 Teleport player to the spectator camera position2D(local)
