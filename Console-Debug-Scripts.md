@@ -82,7 +82,7 @@ Monitor Headlessclient FPS and quantity of AI assigned (change the counter and t
 ```
 {     
  workerAnnounce =  [] spawn {  
-  private _counter = 200; 
+  private _counter = 20; 
   while {_counter > 0} do {  
    { 
     [[remoteExecutedOwner, _counter],   
